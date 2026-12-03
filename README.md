@@ -4,6 +4,8 @@
   <a href="https://lucaslisan.github.io/paradoxon/"><img src="https://img.shields.io/badge/PARADOXON-ECOSSISTEMA-392A4D?style=for-the-badge&labelColor=17151D&color=B13C82" alt="PARADOXON"></a>
   <img src="https://img.shields.io/badge/STATUS-EM%20CONSTANTE%20EVOLUÇÃO-392A4D?style=for-the-badge&labelColor=17151D" alt="Em constante evolução">
 
+  [Manual da marca](https://lucaslisan.github.io/brand.paradoxon/) · [Site institucional](https://lucaslisan.github.io/paradoxon/) · [Fonte oficial da identidade](https://github.com/LucasLiSan/brand.paradoxon)
+
   **DESENVOLVIMENTO · AUTOMAÇÃO · PESQUISA · CRIAÇÃO**
 
   *Questionar o estabelecido. Construir o inexistente. Aprimorar o que já existe.*
@@ -41,21 +43,33 @@ A incompletude não significa aceitar a precariedade. Significa reconhecer que s
 
 ## Ⅲ — ECOSYSTEM / Projetos, experimentos e frentes de atuação
 
-<div align="center"><img src="assets/ecosystem.svg" width="100%" alt="Systems, Products, Intelligence e Nexus"></div>
+<div align="center"><img src="assets/ecosystem.svg" width="100%" alt="LOGOS, MORPH, ORÁCULO e ÆTHER — ecossistema Paradoxon"></div>
 
 A PARADOXON é um ecossistema tecnológico em construção, nascido de experiências acumuladas entre projetos pessoais, acadêmicos, profissionais e colaborativos. **Os projetos apresentados nesta página não são necessariamente produtos ou trabalhos comerciais da PARADOXON.** Eles documentam minha trajetória e dialogam com os setores que pretendo desenvolver. *Intelligence* e *Nexus* permanecem como frentes propostas de expansão.
 
 > **ARCHIVE / PROCESSO CONTÍNUO** — Não escondo as primeiras tentativas: cada protótipo, projeto interrompido, colaboração e mudança de direção faz parte do aprendizado. Um projeto não precisa ter chegado ao mercado para ter produzido conhecimento.
 
-### `01 / SYS` — PARADOXON Systems
+### `01_SYS` — LOGOS / Systems
 
 *Software, sistemas de informação, gestão e transformação digital.*
 
 #### Desenvolvimento atual
 
-**Secretaria Escolar Digital** · *desenvolvimento próprio e aplicação de conhecimentos em processos reais*
+**ÆON — Plataforma modular de gestão institucional** · *desenvolvimento próprio, inicialmente aplicado à gestão escolar*
 
 Construção progressiva de aplicações de gestão escolar, automatização de rotinas administrativas, integração de dados e documentos, controle de informações funcionais e redução da dependência de processos manuais. O trabalho resulta de sucessivas tentativas de compreender, testar e superar limitações encontradas no cotidiano escolar.
+
+<div align="center"><img src="assets/aeon.svg" width="100%" alt="ÆON — O futuro não é um estado final"></div>
+
+ÆON (Arquitetura Estratégica de Operações em Núcleos) é um produto de LOGOS, concebido para evoluir da gestão escolar para outros contextos administrativos. A arquitetura prevê interfaces independentes e integração progressiva, sem confundir planejamento com funcionalidades já entregues.
+
+| Componente | Repositório | Estado |
+|---|---|---|
+| ÆON Web | [webApp.SistemaEscolar](https://github.com/LucasLiSan/webApp.SistemaEscolar) | Aplicação em desenvolvimento, Google Apps Script |
+| ÆON Workspace | [workspace.SistemaEscolar](https://github.com/LucasLiSan/workspace.SistemaEscolar) | Organização e arquitetura do ecossistema |
+| ÆON Mobile | [mobileApp.SistemaEscolar](https://github.com/LucasLiSan/mobileApp.SistemaEscolar) | Desenvolvimento inicial, Android nativo com Kotlin |
+
+**Evolução planejada:** desktop offline-first, infraestrutura local, sincronização e migração progressiva de dados.
 
 #### Arquivo de desenvolvimento / sistemas escolares
 
@@ -85,7 +99,7 @@ Conceito de aplicativo para aproximar turistas de guias disponíveis em tempo re
 
 ---
 
-### `02 / PRD` — PARADOXON Products
+### `02_PRD` — MORPH / Products
 
 *Robótica, dispositivos, produtos físicos e experiências interativas.*
 
@@ -103,7 +117,7 @@ Urnas didáticas, identificação de eleitores, comprovantes, zerésima, boletim
 
 ---
 
-### `03 / INT` — PARADOXON Intelligence
+### `03_INT` — ORÁCULO / Intelligence
 
 *Inteligência aplicada, dados, algoritmos, otimização e investigação.*
 
@@ -131,7 +145,7 @@ Processamento de imagens de lichias, treinamento de modelos Keras/TensorFlow e i
 
 ---
 
-### `04 / NXS` — PARADOXON Nexus
+### `04_NXS` — ÆTHER / Nexus
 
 *Integração, conectividade e autonomia tecnológica.*
 
@@ -139,12 +153,22 @@ Processamento de imagens de lichias, treinamento de modelos Keras/TensorFlow e i
 
 - **MOBO:** comunicação entre ESP32, ESP32-CAM, controle de motores/servos, aplicações mobile e serviços de IA; configuração de rede e integração de firmware.
 - **AquaSense:** estudo de uma arquitetura envolvendo sensores, aplicação desktop e dados para monitoramento de aquaponia.
-- **Secretaria Escolar Digital:** conexão de aplicações, planilhas, documentos, APIs e fluxos de trabalho.
+- **ÆON:** conexão de aplicações, planilhas, documentos, APIs e fluxos de trabalho.
 - **AiVol:** integração de modelos de dados, rotas, serviços backend e persistência para a lógica de coleta otimizada.
 
 **Horizonte de desenvolvimento:** interoperabilidade entre dispositivos e software, ambientes locais e em nuvem, infraestrutura modular, sistemas observáveis e redução de dependências desnecessárias.
 
 ---
+
+### Identidades transversais
+
+| Identidade | Vocação | Escopo |
+|---|---|---|
+| ATLAS | Sustentar | Infraestrutura, servidores e armazenamento |
+| OURO | Preservar | Continuidade, recuperação e integridade |
+| VESPER | Transformar | Evolução, modernização e renovação tecnológica |
+
+Essas identidades representam direções de desenvolvimento, não uma declaração de serviços já disponíveis. Consulte o [Brand System](https://lucaslisan.github.io/brand.paradoxon/) para a arquitetura oficial.
 
 ### `ARCHIVE / TIMELINE` — Percurso de criação
 
@@ -153,7 +177,7 @@ Processamento de imagens de lichias, treinamento de modelos Keras/TensorFlow e i
 | **2023** | Primeiras aplicações de secretaria escolar; folha-espelho funcional; equipe MindBridge; AquaSense / Technote. |
 | **2024** | LanaSystem, pingoDigital e página de transparência; plataforma de guias turísticos acessíveis; marketplace de artistas / Aries; colaboração em pesquisa e artigo do Learny. |
 | **2025** | Desenvolvimento e estudo do AiVol; início da participação no MOBO com foco em IoT e integrações. |
-| **2026** | Ampliação da Secretaria Escolar Digital; aprofundamento das integrações do MOBO; experimentação com modelos MLP e aplicações de IA. |
+| **2026** | Ampliação da gestão escolar e consolidação do conceito ÆON; aprofundamento das integrações do MOBO; experimentação com modelos MLP e aplicações de IA. |
 | **Adiante** | Retomada do AiVol, consolidação de sistemas próprios e evolução das frentes da PARADOXON. |
 
 *Os períodos indicam início ou contexto da participação; não significam que todos os repositórios foram criados ou concluídos naquela mesma data. A organização por setores é temática: um mesmo projeto pode reunir competências de mais de uma frente.*
