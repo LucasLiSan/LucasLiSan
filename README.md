@@ -65,8 +65,9 @@ Construção progressiva de aplicações de gestão escolar, automatização de 
 
 | Componente | Repositório | Estado |
 |---|---|---|
-| ÆON Web | [webApp.SistemaEscolar](https://github.com/LucasLiSan/webApp.SistemaEscolar) | Aplicação em desenvolvimento, Google Apps Script |
 | ÆON Workspace | [workspace.SistemaEscolar](https://github.com/LucasLiSan/workspace.SistemaEscolar) | Organização e arquitetura do ecossistema |
+| ÆON Web | [webApp.SistemaEscolar](https://github.com/LucasLiSan/webApp.SistemaEscolar) | Aplicação em desenvolvimento, Google Apps Script |
+| ÆON Desktop | [desktopApp.SistemaEscolar](https://github.com/LucasLiSan/desktopApp.SistemaEscolar) | Aplicação em desenvolvimento, Tauri 2 / React / TypeScript / SQLite |
 | ÆON Mobile | [mobileApp.SistemaEscolar](https://github.com/LucasLiSan/mobileApp.SistemaEscolar) | Desenvolvimento inicial, Android nativo com Kotlin |
 
 **Evolução planejada:** desktop offline-first, infraestrutura local, sincronização e migração progressiva de dados.
